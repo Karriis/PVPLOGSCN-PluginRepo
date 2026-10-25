@@ -7,7 +7,7 @@
     "InternalName": "PVPLOGSCN",
     "RepoUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo",
     "ApplicableVersion": "any",
-    "Changelog": "* 优化客户端与插件的采集协调，避免重复采集和上传。\n* 地图回放仅在地图事件发生时记录玩家位置，积分和聊天单独记录。\n* 修复部分加载方式下头像、赞助图片无法显示的问题。\n* 优化账号绑定按钮，统一用户身份显示。\n* 统一插件内更新：发现新版本时展示更新日志，确认并完成更新后启用插件；没有更新时静默加载。\n* 加载成功后在游戏聊天栏提示当前版本，更新失败保留错误和重试入口。\n\n本次请先通过卫月完整更新一次插件，后续日常更新按插件内提示完成。",
+    "Changelog": "* 会员开通改为网站微信支付，移除爱发电横幅与旧购买说明。\n* 新增我的邀请、权益记录与旧码兑换入口。\n* 邀请向所有满足验证、绑定及5场有效上传条件的用户开放。",
     "Tags": [
       "pvp",
       "upload",
@@ -15,14 +15,14 @@
       "中文"
     ],
     "IconUrl": "https://pvpdata.com/plugin-icon.png?v=4",
-    "AssemblyVersion": "3.0.3.46",
-    "CanUnloadAsync": false,
     "DalamudApiLevel": 15,
     "LoadSync": false,
+    "CanUnloadAsync": false,
+    "AssemblyVersion": "3.0.3.46",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.53/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.53/latest.zip",
-    "LastUpdate": "1792769271"
+    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.54/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.54/latest.zip",
+    "LastUpdate": "1792935763"
   }
 ]

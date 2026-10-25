@@ -1,18 +1,17 @@
 {
-  "version": "3.0.3.53",
-  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.53/payload.zip",
-  "sha256": "5cdc7963fe3510ba1893fb6e1cde56f1f0952073b11502ee4427fb15a382dc3f",
-  "coreSha256": "cf7d01de7330aed763d4877808d038c7a967b5fe71659f4241d276f523f320d1",
+  "version": "3.0.3.54",
+  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.54/payload.zip",
+  "sha256": "ead6e72a4173a7e601479e205913f8050b3230199ae981492b597700b5e1a7de",
+  "coreSha256": "55862e42fd896c3170a2a259a0f9b6b76f5042d2b7383cdca5468e52598c5049",
   "apiLevel": 15,
   "loaderProtocol": 3,
   "files": {
     "payload/Assets/plugin-icon.png": "df0b5d5b070187b4616caaa4c62e048a38709c240b9ede25adfbd71a541506c7",
     "payload/Assets/profile-avatar.png": "24cbfdd2bcaba8d39a4df897b76338a7c29112be92a495b3ae8c6da435b2a557",
-    "payload/Assets/sponsor-afdian.png": "1ddcc7c05c4d701d1c072a6a7d583c02ab60a1dbf3247c8c297d3f30bec6fb13",
-    "payload/PVPLOGSCN.deps.json": "268123d44fea70a1d4a4e1e613320662b405c303f6a3a8bed8745b87748126a8",
-    "payload/PVPLOGSCN.dll": "cf7d01de7330aed763d4877808d038c7a967b5fe71659f4241d276f523f320d1",
+    "payload/PVPLOGSCN.deps.json": "0736fc3a3671cc04aa3e5af6b95dd2f3ee84008b364a6d1917a6bb6f0a918164",
+    "payload/PVPLOGSCN.dll": "55862e42fd896c3170a2a259a0f9b6b76f5042d2b7383cdca5468e52598c5049",
     "payload/PVPLOGSCN.Updater.deps.json": "45b9a328b85e0de8d573181cb7ee6de8960828b2ac6f11d6a72f8bf72460cb39",
-    "payload/PVPLOGSCN.Updater.dll": "cd2954e18a0f4729ccd61734e96943595931f50187a6daf7cb852c7c7e7ea3c5"
+    "payload/PVPLOGSCN.Updater.dll": "226335f63be306042fddbd1d8ae5393c9b777b4036a0cbde5f2d12d4f1843442"
   },
-  "changelog": "* 优化客户端与插件的采集协调，避免重复采集和上传。\n* 地图回放仅在地图事件发生时记录玩家位置，积分和聊天单独记录。\n* 修复部分加载方式下头像、赞助图片无法显示的问题。\n* 优化账号绑定按钮，统一用户身份显示。\n* 统一插件内更新：发现新版本时展示更新日志，确认并完成更新后启用插件；没有更新时静默加载。\n* 加载成功后在游戏聊天栏提示当前版本，更新失败保留错误和重试入口。\n\n本次请先通过卫月完整更新一次插件，后续日常更新按插件内提示完成。"
+  "changelog": "* 会员开通改为网站微信支付，移除爱发电横幅与旧购买说明。\n* 新增我的邀请、权益记录与旧码兑换入口。\n* 邀请向所有满足验证、绑定及5场有效上传条件的用户开放。"
 }
