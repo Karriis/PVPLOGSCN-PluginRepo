@@ -7,7 +7,7 @@
     "InternalName": "PVPLOGSCN",
     "RepoUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo",
     "ApplicableVersion": "any",
-    "Changelog": "* 会员开通改为网站微信支付，移除爱发电横幅与旧购买说明。\n* 新增我的邀请、权益记录与旧码兑换入口。\n* 邀请向所有满足验证、绑定及5场有效上传条件的用户开放。",
+    "Changelog": "* 移除全部兑换码入口，仅保留网站微信支付开通。\n* 我的邀请和权益记录继续在网站统一管理，已有会员权益不受影响。",
     "Tags": [
       "pvp",
       "upload",
@@ -15,14 +15,14 @@
       "中文"
     ],
     "IconUrl": "https://pvpdata.com/plugin-icon.png?v=4",
-    "DalamudApiLevel": 15,
     "LoadSync": false,
+    "DalamudApiLevel": 15,
     "CanUnloadAsync": false,
     "AssemblyVersion": "3.0.3.46",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.54/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.54/latest.zip",
-    "LastUpdate": "1792935763"
+    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.55/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.55/latest.zip",
+    "LastUpdate": "1792937863"
   }
 ]

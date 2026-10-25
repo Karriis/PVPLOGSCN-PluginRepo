@@ -1,17 +1,17 @@
 {
-  "version": "3.0.3.54",
-  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.54/payload.zip",
-  "sha256": "ead6e72a4173a7e601479e205913f8050b3230199ae981492b597700b5e1a7de",
-  "coreSha256": "55862e42fd896c3170a2a259a0f9b6b76f5042d2b7383cdca5468e52598c5049",
+  "version": "3.0.3.55",
+  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.55/payload.zip",
+  "sha256": "93f94d2715b917106a03723ec14913a89c6a38add54bd09c6b3f2eb279b115c2",
+  "coreSha256": "5433bbe07cb7b563252827350355fa690a8e33b56768214347375fad1ac49b7f",
   "apiLevel": 15,
   "loaderProtocol": 3,
   "files": {
     "payload/Assets/plugin-icon.png": "df0b5d5b070187b4616caaa4c62e048a38709c240b9ede25adfbd71a541506c7",
     "payload/Assets/profile-avatar.png": "24cbfdd2bcaba8d39a4df897b76338a7c29112be92a495b3ae8c6da435b2a557",
-    "payload/PVPLOGSCN.deps.json": "0736fc3a3671cc04aa3e5af6b95dd2f3ee84008b364a6d1917a6bb6f0a918164",
-    "payload/PVPLOGSCN.dll": "55862e42fd896c3170a2a259a0f9b6b76f5042d2b7383cdca5468e52598c5049",
+    "payload/PVPLOGSCN.deps.json": "db4a170920c1180238008381ae8bc90a2945d3e89b1baa4c999987c2ffcc0dd5",
+    "payload/PVPLOGSCN.dll": "5433bbe07cb7b563252827350355fa690a8e33b56768214347375fad1ac49b7f",
     "payload/PVPLOGSCN.Updater.deps.json": "45b9a328b85e0de8d573181cb7ee6de8960828b2ac6f11d6a72f8bf72460cb39",
-    "payload/PVPLOGSCN.Updater.dll": "226335f63be306042fddbd1d8ae5393c9b777b4036a0cbde5f2d12d4f1843442"
+    "payload/PVPLOGSCN.Updater.dll": "0086dfad563e5de4e3de1057134a9f356c92330fe0c83a8e1b81e8de199a9624"
   },
-  "changelog": "* 会员开通改为网站微信支付，移除爱发电横幅与旧购买说明。\n* 新增我的邀请、权益记录与旧码兑换入口。\n* 邀请向所有满足验证、绑定及5场有效上传条件的用户开放。"
+  "changelog": "* 移除全部兑换码入口，仅保留网站微信支付开通。\n* 我的邀请和权益记录继续在网站统一管理，已有会员权益不受影响。"
 }
