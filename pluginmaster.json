@@ -7,7 +7,7 @@
     "InternalName": "PVPLOGSCN",
     "RepoUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo",
     "ApplicableVersion": "any",
-    "Changelog": "使用国服 7.59 的 Dalamud 运行库重新构建。已核对游戏结算函数签名。",
+    "Changelog": "纷争前线现在会在本地战绩中保存并导出详细战斗记录，包括击杀、治疗、控制、净化及无敌事件；新增连续友方位置快照，改善回放移动插值。详细战斗记录不会随普通战绩上传，现有上传格式与记录保持不变。",
     "Tags": [
       "pvp",
       "upload",
@@ -15,14 +15,14 @@
       "中文"
     ],
     "IconUrl": "https://pvpdata.com/plugin-icon.png?v=4",
+    "LoadSync": false,
+    "DalamudApiLevel": 15,
     "CanUnloadAsync": false,
     "AssemblyVersion": "3.0.3.46",
-    "DalamudApiLevel": 15,
-    "LoadSync": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.56/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.56/latest.zip",
-    "LastUpdate": "1796305589"
+    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.57/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.57/latest.zip",
+    "LastUpdate": "1796307148"
   }
 ]
