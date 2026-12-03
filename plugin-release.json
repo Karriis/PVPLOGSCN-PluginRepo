@@ -1,17 +1,17 @@
 {
-  "version": "3.0.3.59",
-  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.59/payload.zip",
-  "sha256": "ccd3138747b05b08f2800add4b47e02ac987e32506db49c71e4d865675709ed8",
-  "coreSha256": "11946513226e611c87a83d477b302f063a7673e975a47f8d9c1fdf7020d5149c",
+  "version": "3.0.3.60",
+  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.60/payload.zip",
+  "sha256": "d2740131b600054699df44d833c9ff3db4ca4b5adb285035bf0d1f12ae8059d8",
+  "coreSha256": "ad98ed269d196ece4e175251b62842d25eecd7a489812f75dd19467e01f0adb9",
   "apiLevel": 15,
   "loaderProtocol": 3,
   "files": {
     "payload/Assets/plugin-icon.png": "df0b5d5b070187b4616caaa4c62e048a38709c240b9ede25adfbd71a541506c7",
     "payload/Assets/profile-avatar.png": "24cbfdd2bcaba8d39a4df897b76338a7c29112be92a495b3ae8c6da435b2a557",
-    "payload/PVPLOGSCN.deps.json": "53a1866878c4f35b1ece4a5c65b729c04f06f38d2a0a257dbd93386a29dcf646",
-    "payload/PVPLOGSCN.dll": "11946513226e611c87a83d477b302f063a7673e975a47f8d9c1fdf7020d5149c",
+    "payload/PVPLOGSCN.deps.json": "66c1c0cba20d9c560f668082e14c3d58b8f6e093bd1632c31452ebfddd9bd7db",
+    "payload/PVPLOGSCN.dll": "ad98ed269d196ece4e175251b62842d25eecd7a489812f75dd19467e01f0adb9",
     "payload/PVPLOGSCN.Updater.deps.json": "45b9a328b85e0de8d573181cb7ee6de8960828b2ac6f11d6a72f8bf72460cb39",
     "payload/PVPLOGSCN.Updater.dll": "375eb67c698e25fa91efdd359208970ed560cc0ac2d6d23bb3a5e3d623e57e0c"
   },
-  "changelog": "补充服务器血量结果采集：通过死亡通知、相同目标和技能序列确认致命技能，修复卫月击杀记录始终没有技能和图标的问题；无法确认的击杀仍保留空技能。每 3 秒记录服务器对象表中已观测的敌我玩家位置，按结算名单标注实际阵营，保留真实采样时间。"
+  "changelog": "补充服务器血量结果采集：通过死亡通知、相同目标和技能序列确认致命技能，修复卫月击杀记录始终没有技能和图标的问题；无法确认的击杀仍保留空技能。每 3 秒记录服务器对象表中已观测的敌我玩家位置，按结算名单标注实际阵营，保留真实采样时间。 积分变化不再重复附带位置快照，避免增加采样频率和上传体积。"
 }
