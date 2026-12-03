@@ -1,17 +1,17 @@
 {
-  "version": "3.0.3.58",
-  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.58/payload.zip",
-  "sha256": "1e84b2fe2b1419ed6078e299b22ed750ded534b81765d4c1703987275d43ef7c",
-  "coreSha256": "76ea148732ad20eb141b1e078321dd781ac2d30f7b22521a46666f09b2671ad0",
+  "version": "3.0.3.59",
+  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.59/payload.zip",
+  "sha256": "ccd3138747b05b08f2800add4b47e02ac987e32506db49c71e4d865675709ed8",
+  "coreSha256": "11946513226e611c87a83d477b302f063a7673e975a47f8d9c1fdf7020d5149c",
   "apiLevel": 15,
   "loaderProtocol": 3,
   "files": {
     "payload/Assets/plugin-icon.png": "df0b5d5b070187b4616caaa4c62e048a38709c240b9ede25adfbd71a541506c7",
     "payload/Assets/profile-avatar.png": "24cbfdd2bcaba8d39a4df897b76338a7c29112be92a495b3ae8c6da435b2a557",
-    "payload/PVPLOGSCN.deps.json": "b869520f91bc3d04e2ad365b64325285bdef31761a943af2188aabb992098b94",
-    "payload/PVPLOGSCN.dll": "76ea148732ad20eb141b1e078321dd781ac2d30f7b22521a46666f09b2671ad0",
+    "payload/PVPLOGSCN.deps.json": "53a1866878c4f35b1ece4a5c65b729c04f06f38d2a0a257dbd93386a29dcf646",
+    "payload/PVPLOGSCN.dll": "11946513226e611c87a83d477b302f063a7673e975a47f8d9c1fdf7020d5149c",
     "payload/PVPLOGSCN.Updater.deps.json": "45b9a328b85e0de8d573181cb7ee6de8960828b2ac6f11d6a72f8bf72460cb39",
     "payload/PVPLOGSCN.Updater.dll": "375eb67c698e25fa91efdd359208970ed560cc0ac2d6d23bb3a5e3d623e57e0c"
   },
-  "changelog": "纷争前线回放改为每 3 秒保存一次友方位置，地图目标事件仍保留位置快照，积分变化不再重复附带位置。本机保留完整战斗记录，同时将击杀、治疗、控制、无敌、连杀、净化和连续控制七类清洗后的事件随战绩上传，云端回放可以显示技能时间线；原始技能负载与调试数据仍仅保存在本地。"
+  "changelog": "补充服务器血量结果采集：通过死亡通知、相同目标和技能序列确认致命技能，修复卫月击杀记录始终没有技能和图标的问题；无法确认的击杀仍保留空技能。每 3 秒记录服务器对象表中已观测的敌我玩家位置，按结算名单标注实际阵营，保留真实采样时间。"
 }

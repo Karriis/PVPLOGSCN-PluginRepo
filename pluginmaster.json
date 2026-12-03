@@ -7,7 +7,7 @@
     "InternalName": "PVPLOGSCN",
     "RepoUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo",
     "ApplicableVersion": "any",
-    "Changelog": "纷争前线回放改为每 3 秒保存一次友方位置，地图目标事件仍保留位置快照，积分变化不再重复附带位置。本机保留完整战斗记录，同时将击杀、治疗、控制、无敌、连杀、净化和连续控制七类清洗后的事件随战绩上传，云端回放可以显示技能时间线；原始技能负载与调试数据仍仅保存在本地。",
+    "Changelog": "补充服务器血量结果采集：通过死亡通知、相同目标和技能序列确认致命技能，修复卫月击杀记录始终没有技能和图标的问题；无法确认的击杀仍保留空技能。每 3 秒记录服务器对象表中已观测的敌我玩家位置，按结算名单标注实际阵营，保留真实采样时间。",
     "Tags": [
       "pvp",
       "upload",
@@ -15,14 +15,14 @@
       "中文"
     ],
     "IconUrl": "https://pvpdata.com/plugin-icon.png?v=4",
+    "DalamudApiLevel": 15,
+    "CanUnloadAsync": false,
     "LoadSync": false,
     "AssemblyVersion": "3.0.3.46",
-    "CanUnloadAsync": false,
-    "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.58/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.58/latest.zip",
-    "LastUpdate": "1796320397"
+    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.59/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.59/latest.zip",
+    "LastUpdate": "1796327798"
   }
 ]
