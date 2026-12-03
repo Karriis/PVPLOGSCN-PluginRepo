@@ -7,7 +7,7 @@
     "InternalName": "PVPLOGSCN",
     "RepoUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo",
     "ApplicableVersion": "any",
-    "Changelog": "* 移除全部兑换码入口，仅保留网站微信支付开通。\n* 我的邀请和权益记录继续在网站统一管理，已有会员权益不受影响。",
+    "Changelog": "使用国服 7.59 的 Dalamud 运行库重新构建。已核对游戏结算函数签名。",
     "Tags": [
       "pvp",
       "upload",
@@ -15,14 +15,14 @@
       "中文"
     ],
     "IconUrl": "https://pvpdata.com/plugin-icon.png?v=4",
-    "LoadSync": false,
-    "DalamudApiLevel": 15,
     "CanUnloadAsync": false,
     "AssemblyVersion": "3.0.3.46",
+    "DalamudApiLevel": 15,
+    "LoadSync": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.55/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.55/latest.zip",
-    "LastUpdate": "1792937863"
+    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.56/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.56/latest.zip",
+    "LastUpdate": "1796305589"
   }
 ]
