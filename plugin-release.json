@@ -1,0 +1,17 @@
+{
+  "version": "3.0.3.56",
+  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.56/payload.zip",
+  "sha256": "111f427e5ea81d82901825c2774742e6ccd0b179acc88e91fba2f6e027416d82",
+  "coreSha256": "e2f401d29b6d7313b26eeec7f0cff5fffcd83561929ddd0ac311e904132e61ce",
+  "apiLevel": 15,
+  "loaderProtocol": 3,
+  "files": {
+    "payload/Assets/plugin-icon.png": "df0b5d5b070187b4616caaa4c62e048a38709c240b9ede25adfbd71a541506c7",
+    "payload/Assets/profile-avatar.png": "24cbfdd2bcaba8d39a4df897b76338a7c29112be92a495b3ae8c6da435b2a557",
+    "payload/PVPLOGSCN.deps.json": "12a2cb7b4096830dc1f5258c5c2a978e08174ed79ca48506b1110d20e00dc5bb",
+    "payload/PVPLOGSCN.dll": "e2f401d29b6d7313b26eeec7f0cff5fffcd83561929ddd0ac311e904132e61ce",
+    "payload/PVPLOGSCN.Updater.deps.json": "45b9a328b85e0de8d573181cb7ee6de8960828b2ac6f11d6a72f8bf72460cb39",
+    "payload/PVPLOGSCN.Updater.dll": "ea2303d191af0ee4667183f86b1bfbfde5b4f1b6adf24ac9c32ff71218378ce6"
+  },
+  "changelog": "使用国服 7.59 的 Dalamud 运行库重新构建。已核对游戏结算函数签名。"
+}
