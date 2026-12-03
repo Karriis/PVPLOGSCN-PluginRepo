@@ -7,7 +7,7 @@
     "InternalName": "PVPLOGSCN",
     "RepoUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo",
     "ApplicableVersion": "any",
-    "Changelog": "补充服务器血量结果采集：通过死亡通知、相同目标和技能序列确认致命技能，修复卫月击杀记录始终没有技能和图标的问题；无法确认的击杀仍保留空技能。每 3 秒记录服务器对象表中已观测的敌我玩家位置，按结算名单标注实际阵营，保留真实采样时间。 积分变化不再重复附带位置快照，避免增加采样频率和上传体积。",
+    "Changelog": "与独立客户端共用采集业务规则、严格击杀证据与上传失败政策，避免两端规则漂移。上传遇到身份失效时等待重新绑定，绑定成功后恢复任务；暂时失败统一退避，状态查询失败也纳入计数，永久拒绝不再反复重试。保留每 3 秒真实位置观测与无法确认致死技能时的通用击杀记录。",
     "Tags": [
       "pvp",
       "upload",
@@ -15,14 +15,14 @@
       "中文"
     ],
     "IconUrl": "https://pvpdata.com/plugin-icon.png?v=4",
-    "CanUnloadAsync": false,
-    "DalamudApiLevel": 15,
     "AssemblyVersion": "3.0.3.46",
     "LoadSync": false,
+    "DalamudApiLevel": 15,
+    "CanUnloadAsync": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.60/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.60/latest.zip",
-    "LastUpdate": "1796329138"
+    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.61/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.61/latest.zip",
+    "LastUpdate": "1796338602"
   }
 ]

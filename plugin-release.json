@@ -1,17 +1,17 @@
 {
-  "version": "3.0.3.60",
-  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.60/payload.zip",
-  "sha256": "d2740131b600054699df44d833c9ff3db4ca4b5adb285035bf0d1f12ae8059d8",
-  "coreSha256": "ad98ed269d196ece4e175251b62842d25eecd7a489812f75dd19467e01f0adb9",
+  "version": "3.0.3.61",
+  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.61/payload.zip",
+  "sha256": "98db6e562829b455cbc821432b667f635c4aa632b2c6c20d97f0e231570793a7",
+  "coreSha256": "2982a3cbfccbbebc640214549efe6ab559a70bf327f5491f63cb2b58e51f44e4",
   "apiLevel": 15,
   "loaderProtocol": 3,
   "files": {
     "payload/Assets/plugin-icon.png": "df0b5d5b070187b4616caaa4c62e048a38709c240b9ede25adfbd71a541506c7",
     "payload/Assets/profile-avatar.png": "24cbfdd2bcaba8d39a4df897b76338a7c29112be92a495b3ae8c6da435b2a557",
-    "payload/PVPLOGSCN.deps.json": "66c1c0cba20d9c560f668082e14c3d58b8f6e093bd1632c31452ebfddd9bd7db",
-    "payload/PVPLOGSCN.dll": "ad98ed269d196ece4e175251b62842d25eecd7a489812f75dd19467e01f0adb9",
+    "payload/PVPLOGSCN.deps.json": "835555e52d1709aa8a1116bfe5b8ae94ee674803991bb0d65951c6962216f389",
+    "payload/PVPLOGSCN.dll": "2982a3cbfccbbebc640214549efe6ab559a70bf327f5491f63cb2b58e51f44e4",
     "payload/PVPLOGSCN.Updater.deps.json": "45b9a328b85e0de8d573181cb7ee6de8960828b2ac6f11d6a72f8bf72460cb39",
-    "payload/PVPLOGSCN.Updater.dll": "375eb67c698e25fa91efdd359208970ed560cc0ac2d6d23bb3a5e3d623e57e0c"
+    "payload/PVPLOGSCN.Updater.dll": "abae95a1d0e01f732da97d0b2835d414a7cef98e2b7521eea4b5e40d1f014556"
   },
-  "changelog": "补充服务器血量结果采集：通过死亡通知、相同目标和技能序列确认致命技能，修复卫月击杀记录始终没有技能和图标的问题；无法确认的击杀仍保留空技能。每 3 秒记录服务器对象表中已观测的敌我玩家位置，按结算名单标注实际阵营，保留真实采样时间。 积分变化不再重复附带位置快照，避免增加采样频率和上传体积。"
+  "changelog": "与独立客户端共用采集业务规则、严格击杀证据与上传失败政策，避免两端规则漂移。上传遇到身份失效时等待重新绑定，绑定成功后恢复任务；暂时失败统一退避，状态查询失败也纳入计数，永久拒绝不再反复重试。保留每 3 秒真实位置观测与无法确认致死技能时的通用击杀记录。"
 }
