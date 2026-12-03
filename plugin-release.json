@@ -1,17 +1,17 @@
 {
-  "version": "3.0.3.55",
-  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.55/payload.zip",
-  "sha256": "93f94d2715b917106a03723ec14913a89c6a38add54bd09c6b3f2eb279b115c2",
-  "coreSha256": "5433bbe07cb7b563252827350355fa690a8e33b56768214347375fad1ac49b7f",
+  "version": "3.0.3.56",
+  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.56/payload.zip",
+  "sha256": "c58e7fa13c20346884d78175a0a3d531935fe62c5252786db93e4f7f70e346d7",
+  "coreSha256": "e2f401d29b6d7313b26eeec7f0cff5fffcd83561929ddd0ac311e904132e61ce",
   "apiLevel": 15,
   "loaderProtocol": 3,
   "files": {
     "payload/Assets/plugin-icon.png": "df0b5d5b070187b4616caaa4c62e048a38709c240b9ede25adfbd71a541506c7",
     "payload/Assets/profile-avatar.png": "24cbfdd2bcaba8d39a4df897b76338a7c29112be92a495b3ae8c6da435b2a557",
-    "payload/PVPLOGSCN.deps.json": "db4a170920c1180238008381ae8bc90a2945d3e89b1baa4c999987c2ffcc0dd5",
-    "payload/PVPLOGSCN.dll": "5433bbe07cb7b563252827350355fa690a8e33b56768214347375fad1ac49b7f",
+    "payload/PVPLOGSCN.deps.json": "12a2cb7b4096830dc1f5258c5c2a978e08174ed79ca48506b1110d20e00dc5bb",
+    "payload/PVPLOGSCN.dll": "e2f401d29b6d7313b26eeec7f0cff5fffcd83561929ddd0ac311e904132e61ce",
     "payload/PVPLOGSCN.Updater.deps.json": "45b9a328b85e0de8d573181cb7ee6de8960828b2ac6f11d6a72f8bf72460cb39",
-    "payload/PVPLOGSCN.Updater.dll": "0086dfad563e5de4e3de1057134a9f356c92330fe0c83a8e1b81e8de199a9624"
+    "payload/PVPLOGSCN.Updater.dll": "ea2303d191af0ee4667183f86b1bfbfde5b4f1b6adf24ac9c32ff71218378ce6"
   },
-  "changelog": "* 移除全部兑换码入口，仅保留网站微信支付开通。\n* 我的邀请和权益记录继续在网站统一管理，已有会员权益不受影响。"
+  "changelog": "使用国服 7.59 的 Dalamud 运行库重新构建。已核对游戏结算函数签名。"
 }
