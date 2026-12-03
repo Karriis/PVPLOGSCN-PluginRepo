@@ -1,0 +1,28 @@
+[
+  {
+    "Author": "Karriis",
+    "Name": "PVPLOGSCN",
+    "Punchline": "更适合中国宝宝体质的PVPLOGS插件",
+    "Description": "PVPLOGSCN 是面向中国大陆《最终幻想XIV》玩家的 PvP 数据记录与上传插件，支持水晶冲突、纷争前线和烈羽争锋。插件可查看本地最近战绩、管理上传日志，并为纷争前线采集地图回放数据。",
+    "InternalName": "PVPLOGSCN",
+    "RepoUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo",
+    "ApplicableVersion": "any",
+    "Changelog": "纷争前线现在会在本地战绩中保存并导出详细战斗记录，包括击杀、治疗、控制、净化及无敌事件；新增连续友方位置快照，改善回放移动插值。详细战斗记录不会随普通战绩上传，现有上传格式与记录保持不变。",
+    "Tags": [
+      "pvp",
+      "upload",
+      "战绩",
+      "中文"
+    ],
+    "IconUrl": "https://pvpdata.com/plugin-icon.png?v=4",
+    "AssemblyVersion": "3.0.3.46",
+    "DalamudApiLevel": 15,
+    "CanUnloadAsync": false,
+    "LoadSync": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.57/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.57/latest.zip",
+    "LastUpdate": "1796307348"
+  }
+]
