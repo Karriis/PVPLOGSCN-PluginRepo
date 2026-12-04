@@ -1,17 +1,17 @@
 {
-  "version": "3.0.3.61",
-  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.61/payload.zip",
-  "sha256": "98db6e562829b455cbc821432b667f635c4aa632b2c6c20d97f0e231570793a7",
-  "coreSha256": "2982a3cbfccbbebc640214549efe6ab559a70bf327f5491f63cb2b58e51f44e4",
+  "version": "3.0.3.62",
+  "archiveUrl": "https://github.com/Karriis/PVPLOGSCN-PluginRepo/releases/download/v3.0.3.62/payload.zip",
+  "sha256": "b47579d3456261a1a880c76afe7e5f946758edfc40edbe37ec838838ed8ea1b3",
+  "coreSha256": "fa5b9fee47f2d34331bb34487fe9f94d39fd0111fd482fe2d464223acca43dfb",
   "apiLevel": 15,
   "loaderProtocol": 3,
   "files": {
     "payload/Assets/plugin-icon.png": "df0b5d5b070187b4616caaa4c62e048a38709c240b9ede25adfbd71a541506c7",
     "payload/Assets/profile-avatar.png": "24cbfdd2bcaba8d39a4df897b76338a7c29112be92a495b3ae8c6da435b2a557",
-    "payload/PVPLOGSCN.deps.json": "835555e52d1709aa8a1116bfe5b8ae94ee674803991bb0d65951c6962216f389",
-    "payload/PVPLOGSCN.dll": "2982a3cbfccbbebc640214549efe6ab559a70bf327f5491f63cb2b58e51f44e4",
+    "payload/PVPLOGSCN.deps.json": "1c7e73b8fff7975e21e7540f43e20deb3f89bcd29c41eb128fe40eecd91c4d42",
+    "payload/PVPLOGSCN.dll": "fa5b9fee47f2d34331bb34487fe9f94d39fd0111fd482fe2d464223acca43dfb",
     "payload/PVPLOGSCN.Updater.deps.json": "45b9a328b85e0de8d573181cb7ee6de8960828b2ac6f11d6a72f8bf72460cb39",
-    "payload/PVPLOGSCN.Updater.dll": "abae95a1d0e01f732da97d0b2835d414a7cef98e2b7521eea4b5e40d1f014556"
+    "payload/PVPLOGSCN.Updater.dll": "5c86027d05b3046748f5e0f578f4bc4a14ad52d3750dd6885375bb897b68bd0c"
   },
-  "changelog": "与独立客户端共用采集业务规则、严格击杀证据与上传失败政策，避免两端规则漂移。上传遇到身份失效时等待重新绑定，绑定成功后恢复任务；暂时失败统一退避，状态查询失败也纳入计数，永久拒绝不再反复重试。保留每 3 秒真实位置观测与无法确认致死技能时的通用击杀记录。"
+  "changelog": "修复致死技能归因：支持完整目标技能与同序列零血量关联，结算保留 2 秒尾部证据并在完整采集后重新判定。无法确认时使用击杀者对该目标、本次生命内最后观测到的技能，明确标注未确认致死；不借其他玩家技能，不跨死亡复用，也不把回退生成多杀。修复身份、反射、乱序和首次零血量边界；卫月与独立客户端继续共用规则。本地保留更完整的原始证据，普通上传不含原始包，不修改历史比赛。"
 }
